@@ -1,0 +1,44 @@
+<section id="experience" class="section experience-section">
+  <div class="container">
+    <!-- Title -->
+    <h2 class="section-title">
+      Work <span class="gradient-text">Experience</span>
+    </h2>
+
+    <!-- Timeline Wrapper -->
+    <div class="timeline-container">
+      <div class="timeline-line"></div>
+
+      @for (item of timeline(); track item.role + item.company) {
+        <div class="timeline-item" [class.current]="item.isCurrent">
+          <!-- Timeline Node (Dot) -->
+          <div class="timeline-node">
+            <div class="node-inner"></div>
+          </div>
+
+          <!-- Timeline Content Card -->
+          <div class="timeline-content glass-card">
+            <div class="timeline-header-meta">
+              <span class="timeline-period">{{ item.period }}</span>
+              @if (item.isCurrent) {
+                <span class="current-tag">Present</span>
+              }
+            </div>
+
+            <h3 class="timeline-role">{{ item.role }}</h3>
+            <h4 class="timeline-company">{{ item.company }}</h4>
+
+            <ul class="timeline-desc-list">
+              @for (desc of item.description; track desc) {
+                <li>
+                  <span class="list-bullet">⚡</span>
+                  <span class="list-text">{{ desc }}</span>
+                </li>
+              }
+            </ul>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
