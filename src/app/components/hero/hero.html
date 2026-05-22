@@ -1,0 +1,76 @@
+<section id="home" class="hero-section">
+  <!-- Glowing abstract background particles -->
+  <div class="blob-grid">
+    <div class="blob blob-1 float-element"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <div class="container hero-container">
+    <!-- Left Hero: Intro Text & CTA -->
+    <div class="hero-content">
+      <div class="intro-badge">
+        <span class="badge-icon">👋</span> Welcome to my digital space
+      </div>
+      
+      <h1 class="hero-title">
+        Hi, I'm <br>
+        <span class="gradient-text">Manoj Reddy</span>
+      </h1>
+      
+      <h2 class="hero-subtitle">
+        I create dynamic, high-performance <br>
+        <span class="typed-wrapper">
+          <span class="typed-accent">{{ typedText() }}</span>
+          <span class="cursor-blink"></span>
+        </span>
+      </h2>
+      
+      <p class="hero-description">
+        Specializing in the MEAN Stack (MongoDB, Express, Angular, Node.js), I build modern, scalable web architectures and visually stunning user interfaces that combine robust backend engineering with seamless frontend design.
+      </p>
+
+      <div class="hero-actions">
+        <button (click)="scrollTo('projects')" class="btn-primary">
+          View Projects
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="action-icon"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+        </button>
+        <button (click)="scrollTo('contact')" class="btn-secondary">
+          Let's Connect
+        </button>
+      </div>
+    </div>
+
+    <!-- Right Hero: High-End Code Glassmorphic Terminal Card -->
+    <div class="hero-visual">
+      <div class="code-terminal glass-card">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="terminal-title">manoj_reddy.json</span>
+        </div>
+        <div class="terminal-body">
+          <pre><code><span class="keyword">const</span> <span class="variable">developer</span> = &#123;
+  <span class="property">name</span>: <span class="string">'Manoj Reddy'</span>,
+  <span class="property">role</span>: <span class="string">'Full Stack Software Engineer'</span>,
+  <span class="property">coreTech</span>: [<span class="string">'MongoDB'</span>, <span class="string">'Express'</span>, <span class="string">'Angular'</span>, <span class="string">'Node.js'</span>],
+  <span class="property">focus</span>: <span class="string">'High Performance & Seamless UX'</span>,
+  <span class="property">philosophy</span>: <span class="string">'Clean code. Scalable systems.'</span>
+&#125;;
+
+<span class="comment">// Execute building awesome applications</span>
+<span class="variable">developer</span>.<span class="method">buildFuture</span>();</code></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Decorative Mouse Scroll Indicator -->
+  <div (click)="scrollTo('about')" class="scroll-indicator">
+    <div class="mouse">
+      <div class="wheel"></div>
+    </div>
+  </div>
+</section>
