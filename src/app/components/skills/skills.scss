@@ -132,11 +132,11 @@
       rgba(255, 255, 255, 0.3),
       transparent
     );
-    animation: barSweep 3s infinite ease-in-out;
+    animation: bar-sweep 3s infinite ease-in-out;
   }
 }
 
-@keyframes barSweep {
+@keyframes bar-sweep {
   0% { left: -100px; }
   60% { left: 100%; }
   100% { left: 100%; }

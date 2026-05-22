@@ -1,4 +1,4 @@
-import { Component, OnInit, OnDestroy, Inject, PLATFORM_ID, signal } from '@angular/core';
+import { Component, OnInit, AfterViewInit, OnDestroy, Inject, PLATFORM_ID, signal } from '@angular/core';
 import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { ThemeService } from '../../services/theme.service';
 
@@ -8,7 +8,7 @@ import { ThemeService } from '../../services/theme.service';
   templateUrl: './header.html',
   styleUrl: './header.scss',
 })
-export class Header implements OnInit, OnDestroy {
+export class Header implements OnInit, AfterViewInit, OnDestroy {
   protected readonly activeSection = signal<string>('home');
   protected readonly isScrolled = signal<boolean>(false);
   protected readonly isMobileMenuOpen = signal<boolean>(false);
@@ -28,7 +28,11 @@ export class Header implements OnInit, OnDestroy {
 
     // Track scroll to add border/glass style on scroll
     window.addEventListener('scroll', this.handleScroll);
-    
+  }
+
+  ngAfterViewInit(): void {
+    if (!this.isBrowser) return;
+
     // Set up intersection observer for sections
     this.setupIntersectionObserver();
   }

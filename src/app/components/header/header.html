@@ -1,19 +1,19 @@
 <header [class.scrolled]="isScrolled()" class="glass-header">
   <div class="header-container">
     <!-- Logo -->
-    <a (click)="scrollTo('home')" class="logo">
+    <a href="#home" (click)="$event.preventDefault(); scrollTo('home')" class="logo">
       <span class="logo-accent">&lt;</span>Manoj<span class="logo-name">Reddy</span><span class="logo-accent"> /&gt;</span>
     </a>
 
     <!-- Desktop Navigation -->
     <nav class="desktop-nav">
       <ul>
-        <li><a (click)="scrollTo('home')" [class.active]="activeSection() === 'home'">Home</a></li>
-        <li><a (click)="scrollTo('about')" [class.active]="activeSection() === 'about'">About</a></li>
-        <li><a (click)="scrollTo('skills')" [class.active]="activeSection() === 'skills'">Skills</a></li>
-        <li><a (click)="scrollTo('projects')" [class.active]="activeSection() === 'projects'">Projects</a></li>
-        <li><a (click)="scrollTo('experience')" [class.active]="activeSection() === 'experience'">Experience</a></li>
-        <li><a (click)="scrollTo('contact')" [class.active]="activeSection() === 'contact'">Contact</a></li>
+        <li><a href="#home" (click)="$event.preventDefault(); scrollTo('home')" [class.active]="activeSection() === 'home'">Home</a></li>
+        <li><a href="#about" (click)="$event.preventDefault(); scrollTo('about')" [class.active]="activeSection() === 'about'">About</a></li>
+        <li><a href="#skills" (click)="$event.preventDefault(); scrollTo('skills')" [class.active]="activeSection() === 'skills'">Skills</a></li>
+        <li><a href="#projects" (click)="$event.preventDefault(); scrollTo('projects')" [class.active]="activeSection() === 'projects'">Projects</a></li>
+        <li><a href="#experience" (click)="$event.preventDefault(); scrollTo('experience')" [class.active]="activeSection() === 'experience'">Experience</a></li>
+        <li><a href="#contact" (click)="$event.preventDefault(); scrollTo('contact')" [class.active]="activeSection() === 'contact'">Contact</a></li>
       </ul>
     </nav>
 
@@ -55,12 +55,12 @@
   <div class="mobile-nav-drawer" [class.open]="isMobileMenuOpen()">
     <nav class="mobile-nav">
       <ul>
-        <li><a (click)="scrollTo('home')" [class.active]="activeSection() === 'home'">Home</a></li>
-        <li><a (click)="scrollTo('about')" [class.active]="activeSection() === 'about'">About</a></li>
-        <li><a (click)="scrollTo('skills')" [class.active]="activeSection() === 'skills'">Skills</a></li>
-        <li><a (click)="scrollTo('projects')" [class.active]="activeSection() === 'projects'">Projects</a></li>
-        <li><a (click)="scrollTo('experience')" [class.active]="activeSection() === 'experience'">Experience</a></li>
-        <li><a (click)="scrollTo('contact')" [class.active]="activeSection() === 'contact'">Contact</a></li>
+        <li><a href="#home" (click)="$event.preventDefault(); scrollTo('home')" [class.active]="activeSection() === 'home'">Home</a></li>
+        <li><a href="#about" (click)="$event.preventDefault(); scrollTo('about')" [class.active]="activeSection() === 'about'">About</a></li>
+        <li><a href="#skills" (click)="$event.preventDefault(); scrollTo('skills')" [class.active]="activeSection() === 'skills'">Skills</a></li>
+        <li><a href="#projects" (click)="$event.preventDefault(); scrollTo('projects')" [class.active]="activeSection() === 'projects'">Projects</a></li>
+        <li><a href="#experience" (click)="$event.preventDefault(); scrollTo('experience')" [class.active]="activeSection() === 'experience'">Experience</a></li>
+        <li><a href="#contact" (click)="$event.preventDefault(); scrollTo('contact')" [class.active]="activeSection() === 'contact'">Contact</a></li>
       </ul>
     </nav>
   </div>

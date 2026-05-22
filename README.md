@@ -1,6 +1,6 @@
-# PrReviewer
+# Angular Portfolio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.12.
+A premium Angular portfolio website showcasing modern web development with glassmorphism design and smooth animations. This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.12.
 
 ## Development server
 
