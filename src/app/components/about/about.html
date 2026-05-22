@@ -1,0 +1,51 @@
+<section id="about" class="section about-section">
+  <div class="container">
+    <!-- Title -->
+    <h2 class="section-title">
+      About <span class="gradient-text">Me</span>
+    </h2>
+
+    <!-- Main Content: Bio & Stats -->
+    <div class="about-grid">
+      <!-- Bio Description -->
+      <div class="about-bio">
+        <h3 class="bio-subtitle">Who is Manoj Reddy?</h3>
+        <p class="bio-text">
+          I am a passionate Full Stack Software Engineer focused on designing and building high-performance, elegant, and secure web solutions. With extensive expertise in the <strong>MEAN Stack</strong>, I thrive at the intersection of robust backend architectures and beautifully responsive user interfaces.
+        </p>
+        <p class="bio-text">
+          My development philosophy is rooted in writing clean, modular, and maintainable code. I enjoy analyzing complex system bottlenecks and engineering elegant, streamlined pathways that enhance performance and scale. Whether it's crafting stateful Angular components or optimizing MongoDB aggregation queries, I approach every challenge with high craftsmanship and analytical depth.
+        </p>
+        <p class="bio-text">
+          Outside of technical design and coding, I enjoy learning about emerging technologies, sharing developer knowledge, and collaborating with cross-functional teams to bring impactful digital products to life.
+        </p>
+      </div>
+
+      <!-- Stats Grid -->
+      <div class="about-stats-container">
+        @for (stat of stats(); track stat.label) {
+          <div class="stat-card glass-card">
+            <h4 class="stat-value">{{ stat.value }}</h4>
+            <h5 class="stat-label">{{ stat.label }}</h5>
+            <p class="stat-desc">{{ stat.desc }}</p>
+          </div>
+        }
+      </div>
+    </div>
+
+    <!-- Strengths Grid -->
+    <div class="strengths-title-wrapper">
+      <h3 class="strengths-subtitle">Core Pillars of My Work</h3>
+    </div>
+    
+    <div class="strengths-grid">
+      @for (strength of strengths(); track strength.title) {
+        <div class="strength-card glass-card">
+          <div class="strength-icon">{{ strength.icon }}</div>
+          <h4 class="strength-title">{{ strength.title }}</h4>
+          <p class="strength-description">{{ strength.description }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>
