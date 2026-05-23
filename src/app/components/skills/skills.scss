@@ -1,0 +1,143 @@
+.skills-section {
+  position: relative;
+  z-index: 10;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.5rem;
+  
+  @media (max-width: 992px) {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+.skill-category-card {
+  padding: 2.5rem 2rem;
+  border-color: rgba(255, 255, 255, 0.04);
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--gradient-glow);
+    opacity: 0;
+    transition: var(--transition-smooth);
+  }
+
+  &:hover {
+    transform: translateY(-5px);
+    border-color: rgba(var(--accent-rgb), 0.15);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    
+    &::before {
+      opacity: 1;
+    }
+  }
+}
+
+/* Category Header */
+.category-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.category-icon {
+  font-size: 1.8rem;
+  filter: drop-shadow(0 4px 8px rgba(var(--accent-rgb), 0.15));
+}
+
+.category-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+/* Skills List */
+.skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.skill-item {
+  width: 100%;
+}
+
+.skill-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.skill-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.skill-percentage {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--accent-primary);
+}
+
+/* Progress Track & Fill */
+.progress-bar-track {
+  width: 100%;
+  height: 6px;
+  background: rgba(var(--accent-rgb), 0.05);
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.02);
+  
+  [data-theme="light"] & {
+    background: rgba(15, 23, 42, 0.04);
+  }
+}
+
+.progress-bar-fill {
+  height: 100%;
+  border-radius: 10px;
+  background: var(--gradient-glow);
+  box-shadow: 0 0 10px rgba(var(--accent-rgb), 0.5);
+  position: relative;
+  transition: width 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+  
+  /* Micro-animation of light sweep on loading */
+  &::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100px;
+    width: 80px;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.3),
+      transparent
+    );
+    animation: barSweep 3s infinite ease-in-out;
+  }
+}
+
+@keyframes barSweep {
+  0% { left: -100px; }
+  60% { left: 100%; }
+  100% { left: 100%; }
+}
