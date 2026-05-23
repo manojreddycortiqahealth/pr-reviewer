@@ -1,0 +1,37 @@
+<section id="skills" class="section skills-section">
+  <div class="container">
+    <!-- Title -->
+    <h2 class="section-title">
+      My <span class="gradient-text">Skills</span>
+    </h2>
+
+    <!-- Skills Grid -->
+    <div class="skills-grid">
+      @for (cat of categories(); track cat.title) {
+        <div class="skill-category-card glass-card">
+          <!-- Category Header -->
+          <div class="category-header">
+            <span class="category-icon">{{ cat.icon }}</span>
+            <h3 class="category-title">{{ cat.title }}</h3>
+          </div>
+
+          <!-- Skills List -->
+          <div class="skills-list">
+            @for (skill of cat.skills; track skill.name) {
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">{{ skill.name }}</span>
+                  <span class="skill-percentage">{{ skill.level }}%</span>
+                </div>
+                <!-- Animated Progress Bar -->
+                <div class="progress-bar-track">
+                  <div class="progress-bar-fill" [style.width.%]="skill.level"></div>
+                </div>
+              </div>
+            }
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
